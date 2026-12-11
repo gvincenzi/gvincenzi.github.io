@@ -440,3 +440,54 @@ footer a{ color: var(--ink); }
   }
 }
 
+/* Griglia compatta Percorso */
+.profile-section{
+  margin-top: 2.25rem;
+}
+
+.profile-section h2{
+  margin-bottom: 1rem;
+}
+
+.profile-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.profile-card{
+  background: var(--paper);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+.profile-card strong{
+  display: block;
+  color: var(--accent);
+  font-size: .92rem;
+  margin-bottom: .35rem;
+}
+
+.profile-card p{
+  margin: 0;
+  font-size: .9rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.profile-card a{
+  color: var(--ink);
+  text-underline-offset: 3px;
+}
+
+.profile-card a:hover{
+  color: var(--accent);
+}
+
+@media (max-width: 720px){
+  .profile-grid{
+    grid-template-columns: 1fr;
+  }
+}
